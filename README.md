@@ -1,4 +1,4 @@
-# sys-one
+# System One Model Demo
 
 A demo of a **decision model** used through the System One API (`/v1/systemone`).
 
